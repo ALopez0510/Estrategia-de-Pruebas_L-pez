@@ -1,0 +1,728 @@
+===== Intento 3 =====
+JAVA_HOME=C:\Program Files\Microsoft\jdk-21.0.5.11-hotspot
+openjdk version "21.0.5" 2024-10-15 LTS
+OpenJDK Runtime Environment Microsoft-10377968 (build 21.0.5+11-LTS)
+OpenJDK 64-Bit Server VM Microsoft-10377968 (build 21.0.5+11-LTS, mixed mode, sharing)
+Apache Maven 3.9.11 (3e54c93a704957b63ee3494413a2b544fd3d825b)
+Maven home: C:\Users\Alexander\maven\apache-maven-3.9.11
+Java version: 21.0.5, vendor: Microsoft, runtime: C:\Program Files\Microsoft\jdk-21.0.5.11-hotspot
+Default locale: es_EC, platform encoding: UTF-8
+OS name: "windows 11", version: "10.0", arch: "amd64", family: "windows"
+Docker 29.2.1
+===== mvn verify =====
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ---------------------< ec.udla:estrategia-pruebas >---------------------
+[INFO] Building ISWZ2202 - Estrategia de pruebas 1.0.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ estrategia-pruebas ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ estrategia-pruebas ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ estrategia-pruebas ---
+[INFO] Copying 1 resource from src\test\resources to target\test-classes
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ estrategia-pruebas ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- surefire:3.5.2:test (default-test) @ estrategia-pruebas ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running ec.udla.pruebas.commission.CommissionServiceBoundaryTest
+Mockito is currently self-attaching to enable the inline-mock-maker. This will no longer work in future releases of the JDK. Please add Mockito as an agent to your build what is described in Mockito's documentation: https://javadoc.io/doc/org.mockito/mockito-core/latest/org/mockito/Mockito.html#0.3
+WARNING: A Java agent has been loaded dynamically (C:\Users\Alexander\.m2\repository\net\bytebuddy\byte-buddy-agent\1.15.11\byte-buddy-agent-1.15.11.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+[INFO] Tests run: 27, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.264 s -- in ec.udla.pruebas.commission.CommissionServiceBoundaryTest
+[INFO] Running ec.udla.pruebas.commission.CommissionServiceTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.055 s -- in ec.udla.pruebas.commission.CommissionServiceTest
+[INFO] Running ec.udla.pruebas.payments.PaymentAuthorizationPactTest
+21:18:30.175 [Thread-3] WARN au.com.dius.pact.core.support.Metrics -- 
+            Please note: we are tracking events anonymously to gather important usage statistics like JVM version
+            and operating system. To disable tracking, set the 'pact_do_not_track' system property or environment
+            variable to 'true'.
+            
+21:18:30.572 [main] INFO au.com.dius.pact.consumer.junit5.PactConsumerTestExt$Companion -- Writing pacts out to default directory
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.046 s -- in ec.udla.pruebas.payments.PaymentAuthorizationPactTest
+[INFO] Running ec.udla.pruebas.payments.PaymentClientWireMockTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.868 s -- in ec.udla.pruebas.payments.PaymentClientWireMockTest
+[INFO] Running ec.udla.pruebas.transactions.TransactionRepositoryH2Test
+21:18:32.764 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [ec.udla.pruebas.transactions.TransactionRepositoryH2Test]: TransactionRepositoryH2Test does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+21:18:32.945 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration ec.udla.pruebas.EstrategiaPruebasApplication for test class ec.udla.pruebas.transactions.TransactionRepositoryH2Test
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.4.1)
+
+2026-12-07T21:18:33.402-05:00  WARN 30012 --- [estrategia-pruebas] [           main] ory$DuplicateJsonObjectContextCustomizer : 
+
+Found multiple occurrences of org.json.JSONObject on the class path:
+
+	jar:file:/C:/Users/Alexander/.m2/repository/com/vaadin/external/google/android-json/0.0.20131108.vaadin1/android-json-0.0.20131108.vaadin1.jar!/org/json/JSONObject.class
+	jar:file:/C:/Users/Alexander/.m2/repository/org/json/json/20240205/json-20240205.jar!/org/json/JSONObject.class
+
+You may wish to exclude one of them to ensure predictable runtime behavior
+
+2026-12-07T21:18:33.421-05:00  INFO 30012 --- [estrategia-pruebas] [           main] e.u.p.t.TransactionRepositoryH2Test      : Starting TransactionRepositoryH2Test using Java 21.0.5 with PID 30012 (started by Alexander in C:\Users\Alexander\source\estrategia-pruebas)
+2026-12-07T21:18:33.421-05:00  INFO 30012 --- [estrategia-pruebas] [           main] e.u.p.t.TransactionRepositoryH2Test      : No active profile set, falling back to 1 default profile: "default"
+2026-12-07T21:18:33.936-05:00  INFO 30012 --- [estrategia-pruebas] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-07T21:18:34.119-05:00  INFO 30012 --- [estrategia-pruebas] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 175 ms. Found 1 JPA repository interface.
+2026-12-07T21:18:34.173-05:00  INFO 30012 --- [estrategia-pruebas] [           main] beddedDataSourceBeanFactoryPostProcessor : Replacing 'dataSource' DataSource bean with embedded version
+2026-12-07T21:18:34.308-05:00  INFO 30012 --- [estrategia-pruebas] [           main] o.s.j.d.e.EmbeddedDatabaseFactory        : Starting embedded database: url='jdbc:h2:mem:7ea56569-1578-4e0b-8ea1-92e4e171dbc0;DB_CLOSE_DELAY=-1;DB_CLOSE_ON_EXIT=false', username='sa'
+2026-12-07T21:18:34.612-05:00  INFO 30012 --- [estrategia-pruebas] [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-07T21:18:34.699-05:00  INFO 30012 --- [estrategia-pruebas] [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.4.Final
+2026-12-07T21:18:34.737-05:00  INFO 30012 --- [estrategia-pruebas] [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-12-07T21:18:34.892-05:00  INFO 30012 --- [estrategia-pruebas] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-07T21:18:34.982-05:00  INFO 30012 --- [estrategia-pruebas] [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'org.springframework.jdbc.datasource.embedded.EmbeddedDatabaseFactory$EmbeddedDataSourceProxy@415c5469']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-07T21:18:35.769-05:00  INFO 30012 --- [estrategia-pruebas] [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+Hibernate: drop table if exists transactions cascade 
+Hibernate: create table transactions (amount numeric(12,2) not null, id bigint generated by default as identity, occurred_at timestamp(6) not null, account_id varchar(20) not null, type enum ('REFUND','SALE') not null, primary key (id))
+2026-12-07T21:18:35.805-05:00  INFO 30012 --- [estrategia-pruebas] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-07T21:18:36.194-05:00  INFO 30012 --- [estrategia-pruebas] [           main] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-07T21:18:37.060-05:00  INFO 30012 --- [estrategia-pruebas] [           main] e.u.p.t.TransactionRepositoryH2Test      : Started TransactionRepositoryH2Test in 4.043 seconds (process running for 10.535)
+Hibernate: select t1_0.id,t1_0.account_id,t1_0.amount,t1_0.occurred_at,t1_0.type from transactions t1_0
+Hibernate: insert into transactions (account_id,amount,occurred_at,type,id) values (?,?,?,?,default)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type,id) values (?,?,?,?,default)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type,id) values (?,?,?,?,default)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type,id) values (?,?,?,?,default)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type,id) values (?,?,?,?,default)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type,id) values (?,?,?,?,default)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type,id) values (?,?,?,?,default)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type,id) values (?,?,?,?,default)
+Hibernate: select t1_0.id,t1_0.account_id,t1_0.amount,t1_0.occurred_at,t1_0.type from transactions t1_0 where t1_0.occurred_at between ? and ? order by t1_0.occurred_at
+Hibernate: select t1_0.id,t1_0.account_id,t1_0.amount,t1_0.occurred_at,t1_0.type from transactions t1_0
+Hibernate: delete from transactions where id=?
+Hibernate: delete from transactions where id=?
+Hibernate: delete from transactions where id=?
+Hibernate: delete from transactions where id=?
+Hibernate: delete from transactions where id=?
+Hibernate: delete from transactions where id=?
+Hibernate: delete from transactions where id=?
+Hibernate: delete from transactions where id=?
+Hibernate: insert into transactions (account_id,amount,occurred_at,type,id) values (?,?,?,?,default)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type,id) values (?,?,?,?,default)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type,id) values (?,?,?,?,default)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type,id) values (?,?,?,?,default)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type,id) values (?,?,?,?,default)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type,id) values (?,?,?,?,default)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type,id) values (?,?,?,?,default)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type,id) values (?,?,?,?,default)
+Hibernate: select t1_0.id,t1_0.account_id,t1_0.amount,t1_0.occurred_at,t1_0.type from transactions t1_0 where t1_0.occurred_at between ? and ? order by t1_0.occurred_at
+Hibernate: select t1_0.id,t1_0.account_id,t1_0.amount,t1_0.occurred_at,t1_0.type from transactions t1_0
+Hibernate: delete from transactions where id=?
+Hibernate: delete from transactions where id=?
+Hibernate: delete from transactions where id=?
+Hibernate: delete from transactions where id=?
+Hibernate: delete from transactions where id=?
+Hibernate: delete from transactions where id=?
+Hibernate: delete from transactions where id=?
+Hibernate: delete from transactions where id=?
+Hibernate: insert into transactions (account_id,amount,occurred_at,type,id) values (?,?,?,?,default)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type,id) values (?,?,?,?,default)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type,id) values (?,?,?,?,default)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type,id) values (?,?,?,?,default)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type,id) values (?,?,?,?,default)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type,id) values (?,?,?,?,default)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type,id) values (?,?,?,?,default)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type,id) values (?,?,?,?,default)
+Hibernate: select t1_0.id,t1_0.account_id,t1_0.amount,t1_0.occurred_at,t1_0.type from transactions t1_0 where t1_0.occurred_at>=? and t1_0.occurred_at<? order by t1_0.occurred_at
+Hibernate: select t1_0.id,t1_0.account_id,t1_0.amount,t1_0.occurred_at,t1_0.type from transactions t1_0
+Hibernate: delete from transactions where id=?
+Hibernate: delete from transactions where id=?
+Hibernate: delete from transactions where id=?
+Hibernate: delete from transactions where id=?
+Hibernate: delete from transactions where id=?
+Hibernate: delete from transactions where id=?
+Hibernate: delete from transactions where id=?
+Hibernate: delete from transactions where id=?
+Hibernate: insert into transactions (account_id,amount,occurred_at,type,id) values (?,?,?,?,default)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type,id) values (?,?,?,?,default)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type,id) values (?,?,?,?,default)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type,id) values (?,?,?,?,default)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type,id) values (?,?,?,?,default)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type,id) values (?,?,?,?,default)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type,id) values (?,?,?,?,default)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type,id) values (?,?,?,?,default)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type,id) values (?,?,?,?,default)
+Hibernate: select t1_0.id,t1_0.account_id,t1_0.amount,t1_0.occurred_at,t1_0.type from transactions t1_0 where t1_0.occurred_at>=? and t1_0.occurred_at<? order by t1_0.occurred_at
+Hibernate: select t1_0.id,t1_0.account_id,t1_0.amount,t1_0.occurred_at,t1_0.type from transactions t1_0
+Hibernate: delete from transactions where id=?
+Hibernate: delete from transactions where id=?
+Hibernate: delete from transactions where id=?
+Hibernate: delete from transactions where id=?
+Hibernate: delete from transactions where id=?
+Hibernate: delete from transactions where id=?
+Hibernate: delete from transactions where id=?
+Hibernate: delete from transactions where id=?
+Hibernate: delete from transactions where id=?
+Hibernate: insert into transactions (account_id,amount,occurred_at,type,id) values (?,?,?,?,default)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type,id) values (?,?,?,?,default)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type,id) values (?,?,?,?,default)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type,id) values (?,?,?,?,default)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type,id) values (?,?,?,?,default)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type,id) values (?,?,?,?,default)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type,id) values (?,?,?,?,default)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type,id) values (?,?,?,?,default)
+Hibernate: select coalesce(sum(t1_0.amount),0) from transactions t1_0 where t1_0.account_id=? and t1_0.type='SALE' and t1_0.occurred_at>=? and t1_0.occurred_at<?
+Hibernate: select t1_0.id,t1_0.account_id,t1_0.amount,t1_0.occurred_at,t1_0.type from transactions t1_0
+Hibernate: delete from transactions where id=?
+Hibernate: delete from transactions where id=?
+Hibernate: delete from transactions where id=?
+Hibernate: delete from transactions where id=?
+Hibernate: delete from transactions where id=?
+Hibernate: delete from transactions where id=?
+Hibernate: delete from transactions where id=?
+Hibernate: delete from transactions where id=?
+Hibernate: insert into transactions (account_id,amount,occurred_at,type,id) values (?,?,?,?,default)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type,id) values (?,?,?,?,default)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type,id) values (?,?,?,?,default)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type,id) values (?,?,?,?,default)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type,id) values (?,?,?,?,default)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type,id) values (?,?,?,?,default)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type,id) values (?,?,?,?,default)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type,id) values (?,?,?,?,default)
+Hibernate: select coalesce(sum(t1_0.amount),0) from transactions t1_0 where t1_0.account_id=? and t1_0.type='SALE' and t1_0.occurred_at>=? and t1_0.occurred_at<?
+Hibernate: select t1_0.id,t1_0.account_id,t1_0.amount,t1_0.occurred_at,t1_0.type from transactions t1_0
+Hibernate: delete from transactions where id=?
+Hibernate: delete from transactions where id=?
+Hibernate: delete from transactions where id=?
+Hibernate: delete from transactions where id=?
+Hibernate: delete from transactions where id=?
+Hibernate: delete from transactions where id=?
+Hibernate: delete from transactions where id=?
+Hibernate: delete from transactions where id=?
+Hibernate: insert into transactions (account_id,amount,occurred_at,type,id) values (?,?,?,?,default)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type,id) values (?,?,?,?,default)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type,id) values (?,?,?,?,default)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type,id) values (?,?,?,?,default)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type,id) values (?,?,?,?,default)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type,id) values (?,?,?,?,default)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type,id) values (?,?,?,?,default)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type,id) values (?,?,?,?,default)
+Hibernate: select t1_0.id,t1_0.account_id,t1_0.amount,t1_0.occurred_at,t1_0.type from transactions t1_0 where t1_0.occurred_at>=? and t1_0.occurred_at<? order by t1_0.occurred_at
+Hibernate: select t1_0.id,t1_0.account_id,t1_0.amount,t1_0.occurred_at,t1_0.type from transactions t1_0 where t1_0.occurred_at>=? and t1_0.occurred_at<? order by t1_0.occurred_at
+Hibernate: select t1_0.id,t1_0.account_id,t1_0.amount,t1_0.occurred_at,t1_0.type from transactions t1_0
+Hibernate: delete from transactions where id=?
+Hibernate: delete from transactions where id=?
+Hibernate: delete from transactions where id=?
+Hibernate: delete from transactions where id=?
+Hibernate: delete from transactions where id=?
+Hibernate: delete from transactions where id=?
+Hibernate: delete from transactions where id=?
+Hibernate: delete from transactions where id=?
+Hibernate: insert into transactions (account_id,amount,occurred_at,type,id) values (?,?,?,?,default)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type,id) values (?,?,?,?,default)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type,id) values (?,?,?,?,default)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type,id) values (?,?,?,?,default)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type,id) values (?,?,?,?,default)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type,id) values (?,?,?,?,default)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type,id) values (?,?,?,?,default)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type,id) values (?,?,?,?,default)
+Hibernate: select t1_0.id,t1_0.account_id,t1_0.amount,t1_0.occurred_at,t1_0.type from transactions t1_0 where t1_0.occurred_at>=? and t1_0.occurred_at<? order by t1_0.occurred_at
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 4.822 s -- in ec.udla.pruebas.transactions.TransactionRepositoryH2Test
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 49, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jar:3.4.2:jar (default-jar) @ estrategia-pruebas ---
+[INFO] 
+[INFO] --- spring-boot:3.4.1:repackage (repackage) @ estrategia-pruebas ---
+[INFO] Replacing main artifact C:\Users\Alexander\source\estrategia-pruebas\target\estrategia-pruebas-1.0.0.jar with repackaged archive, adding nested dependencies in BOOT-INF/.
+[INFO] The original artifact has been renamed to C:\Users\Alexander\source\estrategia-pruebas\target\estrategia-pruebas-1.0.0.jar.original
+[INFO] 
+[INFO] --- failsafe:3.5.2:integration-test (default) @ estrategia-pruebas ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running ec.udla.pruebas.payments.PaymentsProviderPactIT
+21:18:39.656 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [ec.udla.pruebas.payments.PaymentsProviderPactIT]: PaymentsProviderPactIT does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+21:18:39.837 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration ec.udla.pruebas.EstrategiaPruebasApplication for test class ec.udla.pruebas.payments.PaymentsProviderPactIT
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.4.1)
+
+2026-12-07T21:18:41.065-05:00  WARN 34716 --- [estrategia-pruebas] [           main] ory$DuplicateJsonObjectContextCustomizer : 
+
+Found multiple occurrences of org.json.JSONObject on the class path:
+
+	jar:file:/C:/Users/Alexander/.m2/repository/com/vaadin/external/google/android-json/0.0.20131108.vaadin1/android-json-0.0.20131108.vaadin1.jar!/org/json/JSONObject.class
+	jar:file:/C:/Users/Alexander/.m2/repository/org/json/json/20240205/json-20240205.jar!/org/json/JSONObject.class
+
+You may wish to exclude one of them to ensure predictable runtime behavior
+
+2026-12-07T21:18:41.086-05:00  INFO 34716 --- [estrategia-pruebas] [           main] e.u.p.payments.PaymentsProviderPactIT    : Starting PaymentsProviderPactIT using Java 21.0.5 with PID 34716 (started by Alexander in C:\Users\Alexander\source\estrategia-pruebas)
+2026-12-07T21:18:41.086-05:00  INFO 34716 --- [estrategia-pruebas] [           main] e.u.p.payments.PaymentsProviderPactIT    : No active profile set, falling back to 1 default profile: "default"
+2026-12-07T21:18:42.088-05:00  INFO 34716 --- [estrategia-pruebas] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-07T21:18:42.289-05:00  INFO 34716 --- [estrategia-pruebas] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 187 ms. Found 1 JPA repository interface.
+2026-12-07T21:18:43.013-05:00  INFO 34716 --- [estrategia-pruebas] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 0 (http)
+2026-12-07T21:18:43.033-05:00  INFO 34716 --- [estrategia-pruebas] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-07T21:18:43.033-05:00  INFO 34716 --- [estrategia-pruebas] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.34]
+2026-12-07T21:18:43.182-05:00  INFO 34716 --- [estrategia-pruebas] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-12-07T21:18:43.186-05:00  INFO 34716 --- [estrategia-pruebas] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1885 ms
+2026-12-07T21:18:43.330-05:00  INFO 34716 --- [estrategia-pruebas] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-07T21:18:43.533-05:00  INFO 34716 --- [estrategia-pruebas] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:af3671a0-5f37-43c2-b372-d1d9c4278662 user=SA
+2026-12-07T21:18:43.535-05:00  INFO 34716 --- [estrategia-pruebas] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-07T21:18:43.621-05:00  INFO 34716 --- [estrategia-pruebas] [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-07T21:18:43.710-05:00  INFO 34716 --- [estrategia-pruebas] [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.4.Final
+2026-12-07T21:18:43.752-05:00  INFO 34716 --- [estrategia-pruebas] [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-12-07T21:18:44.073-05:00  INFO 34716 --- [estrategia-pruebas] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-07T21:18:44.155-05:00  INFO 34716 --- [estrategia-pruebas] [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-07T21:18:44.973-05:00  INFO 34716 --- [estrategia-pruebas] [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-07T21:18:45.008-05:00  INFO 34716 --- [estrategia-pruebas] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-07T21:18:45.668-05:00  INFO 34716 --- [estrategia-pruebas] [           main] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-07T21:18:46.886-05:00  INFO 34716 --- [estrategia-pruebas] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 55226 (http) with context path '/'
+2026-12-07T21:18:46.898-05:00  INFO 34716 --- [estrategia-pruebas] [           main] e.u.p.payments.PaymentsProviderPactIT    : Started PaymentsProviderPactIT in 6.117 seconds (process running for 8.163)
+Mockito is currently self-attaching to enable the inline-mock-maker. This will no longer work in future releases of the JDK. Please add Mockito as an agent to your build what is described in Mockito's documentation: https://javadoc.io/doc/org.mockito/mockito-core/latest/org/mockito/Mockito.html#0.3
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+WARNING: A Java agent has been loaded dynamically (C:\Users\Alexander\.m2\repository\net\bytebuddy\byte-buddy-agent\1.15.11\byte-buddy-agent-1.15.11.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+2026-12-07T21:18:47.471-05:00  INFO 34716 --- [estrategia-pruebas] [           main] rificationStateChangeExtension$Companion : Invoking state change method 'la tarjeta tok_sin_fondos no tiene saldo':SETUP
+
+Verifying a pact between checkout-service and payments-service
+  [Using File target\pacts\checkout-service-payments-service.json]
+  Given la tarjeta tok_sin_fondos no tiene saldo
+  una autorizacion con fondos insuficientes
+2026-12-07T21:18:47.639-05:00  WARN 34716 --- [estrategia-pruebas] [       Thread-3] au.com.dius.pact.core.support.Metrics    : 
+            Please note: we are tracking events anonymously to gather important usage statistics like JVM version
+            and operating system. To disable tracking, set the 'pact_do_not_track' system property or environment
+            variable to 'true'.
+            
+2026-12-07T21:18:47.731-05:00  INFO 34716 --- [estrategia-pruebas] [o-auto-1-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-07T21:18:47.731-05:00  INFO 34716 --- [estrategia-pruebas] [o-auto-1-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-07T21:18:47.738-05:00  INFO 34716 --- [estrategia-pruebas] [o-auto-1-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 7 ms
+    returns a response which
+      has status code 402 (OK)
+      has a matching body (OK)
+2026-12-07T21:18:47.934-05:00  WARN 34716 --- [estrategia-pruebas] [           main] a.c.d.p.p.DefaultTestResultAccumulator   : Not all of the 3 were verified. The following were missing:
+2026-12-07T21:18:47.934-05:00  WARN 34716 --- [estrategia-pruebas] [           main] a.c.d.p.p.DefaultTestResultAccumulator   :     una autorizacion de 150.75 USD con fondos suficientes
+2026-12-07T21:18:47.934-05:00  WARN 34716 --- [estrategia-pruebas] [           main] a.c.d.p.p.DefaultTestResultAccumulator   :     una autorizacion con monto negativo
+2026-12-07T21:18:47.951-05:00  INFO 34716 --- [estrategia-pruebas] [           main] rificationStateChangeExtension$Companion : Invoking state change method 'la tarjeta tok_visa_ok tiene fondos suficientes':SETUP
+
+Verifying a pact between checkout-service and payments-service
+  [Using File target\pacts\checkout-service-payments-service.json]
+  Given la tarjeta tok_visa_ok tiene fondos suficientes
+  una autorizacion de 150.75 USD con fondos suficientes
+    returns a response which
+      has status code 200 (OK)
+      has a matching body (OK)
+2026-12-07T21:18:47.975-05:00  WARN 34716 --- [estrategia-pruebas] [           main] a.c.d.p.p.DefaultTestResultAccumulator   : Not all of the 3 were verified. The following were missing:
+2026-12-07T21:18:47.975-05:00  WARN 34716 --- [estrategia-pruebas] [           main] a.c.d.p.p.DefaultTestResultAccumulator   :     una autorizacion con monto negativo
+
+Verifying a pact between checkout-service and payments-service
+  [Using File target\pacts\checkout-service-payments-service.json]
+  una autorizacion con monto negativo
+    returns a response which
+      has status code 422 (OK)
+      has a matching body (OK)
+2026-12-07T21:18:47.989-05:00  WARN 34716 --- [estrategia-pruebas] [           main] a.c.d.p.p.DefaultTestResultAccumulator   : Skipping publishing of verification results as it has been disabled (pact.verifier.publishResults is not 'true')
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 8.508 s -- in ec.udla.pruebas.payments.PaymentsProviderPactIT
+[INFO] Running ec.udla.pruebas.transactions.TransactionRepositoryPostgresIT
+2026-12-07T21:18:48.007-05:00  INFO 34716 --- [estrategia-pruebas] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [ec.udla.pruebas.transactions.TransactionRepositoryPostgresIT]: TransactionRepositoryPostgresIT does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-07T21:18:48.080-05:00  INFO 34716 --- [estrategia-pruebas] [           main] org.testcontainers.images.PullPolicy     : Image pull policy will be performed by: DefaultPullPolicy()
+2026-12-07T21:18:48.086-05:00  INFO 34716 --- [estrategia-pruebas] [           main] o.t.utility.ImageNameSubstitutor         : Image name substitution will be performed by: DefaultImageNameSubstitutor (composite of 'ConfigurationFileImageNameSubstitutor' and 'PrefixingImageNameSubstitutor')
+2026-12-07T21:18:48.102-05:00  INFO 34716 --- [estrategia-pruebas] [           main] org.testcontainers.DockerClientFactory   : Testcontainers version: 1.21.4
+2026-12-07T21:18:48.297-05:00  INFO 34716 --- [estrategia-pruebas] [           main] o.t.d.DockerClientProviderStrategy       : Loaded org.testcontainers.dockerclient.NpipeSocketClientProviderStrategy from ~/.testcontainers.properties, will try it first
+2026-12-07T21:18:48.587-05:00  INFO 34716 --- [estrategia-pruebas] [           main] o.t.d.DockerClientProviderStrategy       : Found Docker environment with local Npipe socket (npipe:////./pipe/docker_engine)
+2026-12-07T21:18:48.590-05:00  INFO 34716 --- [estrategia-pruebas] [           main] org.testcontainers.DockerClientFactory   : Docker host IP address is localhost
+2026-12-07T21:18:48.611-05:00  INFO 34716 --- [estrategia-pruebas] [           main] org.testcontainers.DockerClientFactory   : Connected to docker: 
+  Server Version: 29.2.1
+  API Version: 1.53
+  Operating System: Docker Desktop
+  Total Memory: 7893 MB
+  Labels: 
+    com.docker.desktop.address=npipe://\\.\pipe\docker_cli
+2026-12-07T21:18:48.710-05:00  INFO 34716 --- [estrategia-pruebas] [           main] tc.testcontainers/ryuk:0.12.0            : Creating container for image: testcontainers/ryuk:0.12.0
+2026-12-07T21:18:48.837-05:00  INFO 34716 --- [estrategia-pruebas] [           main] o.t.utility.RegistryAuthLocator          : Credential helper/store (docker-credential-desktop) does not have credentials for https://index.docker.io/v1/
+2026-12-07T21:18:48.990-05:00  INFO 34716 --- [estrategia-pruebas] [           main] tc.testcontainers/ryuk:0.12.0            : Container testcontainers/ryuk:0.12.0 is starting: 677a2c598a8e22b0130297b5d3816052bc937b01eb2502a1ca73aa63b0b1814e
+2026-12-07T21:18:49.498-05:00  INFO 34716 --- [estrategia-pruebas] [           main] tc.testcontainers/ryuk:0.12.0            : Container testcontainers/ryuk:0.12.0 started in PT0.7875466S
+2026-12-07T21:18:49.501-05:00  INFO 34716 --- [estrategia-pruebas] [           main] o.t.utility.RyukResourceReaper           : Ryuk started - will monitor and terminate Testcontainers containers on JVM exit
+2026-12-07T21:18:49.501-05:00  INFO 34716 --- [estrategia-pruebas] [           main] org.testcontainers.DockerClientFactory   : Checking the system...
+2026-12-07T21:18:49.501-05:00  INFO 34716 --- [estrategia-pruebas] [           main] org.testcontainers.DockerClientFactory   : ?? Docker server version should be at least 1.6.0
+2026-12-07T21:18:49.524-05:00  INFO 34716 --- [estrategia-pruebas] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration ec.udla.pruebas.EstrategiaPruebasApplication for test class ec.udla.pruebas.transactions.TransactionRepositoryPostgresIT
+2026-12-07T21:18:49.529-05:00  INFO 34716 --- [estrategia-pruebas] [           main] tc.postgres:16-alpine                    : Creating container for image: postgres:16-alpine
+2026-12-07T21:18:49.628-05:00  INFO 34716 --- [estrategia-pruebas] [           main] tc.postgres:16-alpine                    : Container postgres:16-alpine is starting: 89d2829aef6083692941ee9884ce2a9bf56433a5423e36ee5cce687f1e09ba84
+2026-12-07T21:18:51.653-05:00  INFO 34716 --- [estrategia-pruebas] [           main] tc.postgres:16-alpine                    : Container postgres:16-alpine started in PT2.1239305S
+2026-12-07T21:18:51.654-05:00  INFO 34716 --- [estrategia-pruebas] [           main] tc.postgres:16-alpine                    : Container is started (JDBC URL: jdbc:postgresql://localhost:57762/test?loggerLevel=OFF)
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.4.1)
+
+2026-12-07T21:18:51.692-05:00  WARN 34716 --- [estrategia-pruebas] [           main] ory$DuplicateJsonObjectContextCustomizer : 
+
+Found multiple occurrences of org.json.JSONObject on the class path:
+
+	jar:file:/C:/Users/Alexander/.m2/repository/com/vaadin/external/google/android-json/0.0.20131108.vaadin1/android-json-0.0.20131108.vaadin1.jar!/org/json/JSONObject.class
+	jar:file:/C:/Users/Alexander/.m2/repository/org/json/json/20240205/json-20240205.jar!/org/json/JSONObject.class
+
+You may wish to exclude one of them to ensure predictable runtime behavior
+
+2026-12-07T21:18:51.692-05:00  INFO 34716 --- [estrategia-pruebas] [           main] e.u.p.t.TransactionRepositoryPostgresIT  : Starting TransactionRepositoryPostgresIT using Java 21.0.5 with PID 34716 (started by Alexander in C:\Users\Alexander\source\estrategia-pruebas)
+2026-12-07T21:18:51.692-05:00  INFO 34716 --- [estrategia-pruebas] [           main] e.u.p.t.TransactionRepositoryPostgresIT  : No active profile set, falling back to 1 default profile: "default"
+2026-12-07T21:18:51.804-05:00  INFO 34716 --- [estrategia-pruebas] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-07T21:18:51.829-05:00  INFO 34716 --- [estrategia-pruebas] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 19 ms. Found 1 JPA repository interface.
+2026-12-07T21:18:51.949-05:00  INFO 34716 --- [estrategia-pruebas] [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-07T21:18:51.949-05:00  INFO 34716 --- [estrategia-pruebas] [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-12-07T21:18:51.965-05:00  INFO 34716 --- [estrategia-pruebas] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-07T21:18:51.969-05:00  INFO 34716 --- [estrategia-pruebas] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Starting...
+2026-12-07T21:18:52.116-05:00  INFO 34716 --- [estrategia-pruebas] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-2 - Added connection org.postgresql.jdbc.PgConnection@2546604e
+2026-12-07T21:18:52.116-05:00  INFO 34716 --- [estrategia-pruebas] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Start completed.
+2026-12-07T21:18:52.133-05:00  INFO 34716 --- [estrategia-pruebas] [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-2)']
+	Database driver: undefined/unknown
+	Database version: 16.16
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-07T21:18:52.200-05:00  INFO 34716 --- [estrategia-pruebas] [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+Hibernate: set client_min_messages = WARNING
+Hibernate: drop table if exists transactions cascade
+Hibernate: create table transactions (amount numeric(12,2) not null, id bigint generated by default as identity, occurred_at timestamp(6) not null, type varchar(10) not null check (type in ('SALE','REFUND')), account_id varchar(20) not null, primary key (id))
+2026-12-07T21:18:52.217-05:00  INFO 34716 --- [estrategia-pruebas] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-07T21:18:52.258-05:00  INFO 34716 --- [estrategia-pruebas] [           main] e.u.p.t.TransactionRepositoryPostgresIT  : Started TransactionRepositoryPostgresIT in 0.6 seconds (process running for 13.52)
+Hibernate: select t1_0.id,t1_0.account_id,t1_0.amount,t1_0.occurred_at,t1_0.type from transactions t1_0
+Hibernate: insert into transactions (account_id,amount,occurred_at,type) values (?,?,?,?)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type) values (?,?,?,?)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type) values (?,?,?,?)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type) values (?,?,?,?)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type) values (?,?,?,?)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type) values (?,?,?,?)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type) values (?,?,?,?)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type) values (?,?,?,?)
+Hibernate: select t1_0.id,t1_0.account_id,t1_0.amount,t1_0.occurred_at,t1_0.type from transactions t1_0 where t1_0.occurred_at between ? and ? order by t1_0.occurred_at
+Hibernate: select t1_0.id,t1_0.account_id,t1_0.amount,t1_0.occurred_at,t1_0.type from transactions t1_0
+Hibernate: delete from transactions where id=?
+Hibernate: delete from transactions where id=?
+Hibernate: delete from transactions where id=?
+Hibernate: delete from transactions where id=?
+Hibernate: delete from transactions where id=?
+Hibernate: delete from transactions where id=?
+Hibernate: delete from transactions where id=?
+Hibernate: delete from transactions where id=?
+Hibernate: insert into transactions (account_id,amount,occurred_at,type) values (?,?,?,?)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type) values (?,?,?,?)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type) values (?,?,?,?)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type) values (?,?,?,?)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type) values (?,?,?,?)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type) values (?,?,?,?)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type) values (?,?,?,?)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type) values (?,?,?,?)
+Hibernate: select t1_0.id,t1_0.account_id,t1_0.amount,t1_0.occurred_at,t1_0.type from transactions t1_0 where t1_0.occurred_at between ? and ? order by t1_0.occurred_at
+Hibernate: select t1_0.id,t1_0.account_id,t1_0.amount,t1_0.occurred_at,t1_0.type from transactions t1_0
+Hibernate: delete from transactions where id=?
+Hibernate: delete from transactions where id=?
+Hibernate: delete from transactions where id=?
+Hibernate: delete from transactions where id=?
+Hibernate: delete from transactions where id=?
+Hibernate: delete from transactions where id=?
+Hibernate: delete from transactions where id=?
+Hibernate: delete from transactions where id=?
+Hibernate: insert into transactions (account_id,amount,occurred_at,type) values (?,?,?,?)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type) values (?,?,?,?)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type) values (?,?,?,?)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type) values (?,?,?,?)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type) values (?,?,?,?)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type) values (?,?,?,?)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type) values (?,?,?,?)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type) values (?,?,?,?)
+Hibernate: select t1_0.id,t1_0.account_id,t1_0.amount,t1_0.occurred_at,t1_0.type from transactions t1_0 where t1_0.occurred_at>=? and t1_0.occurred_at<? order by t1_0.occurred_at
+Hibernate: select t1_0.id,t1_0.account_id,t1_0.amount,t1_0.occurred_at,t1_0.type from transactions t1_0
+Hibernate: delete from transactions where id=?
+Hibernate: delete from transactions where id=?
+Hibernate: delete from transactions where id=?
+Hibernate: delete from transactions where id=?
+Hibernate: delete from transactions where id=?
+Hibernate: delete from transactions where id=?
+Hibernate: delete from transactions where id=?
+Hibernate: delete from transactions where id=?
+Hibernate: insert into transactions (account_id,amount,occurred_at,type) values (?,?,?,?)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type) values (?,?,?,?)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type) values (?,?,?,?)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type) values (?,?,?,?)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type) values (?,?,?,?)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type) values (?,?,?,?)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type) values (?,?,?,?)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type) values (?,?,?,?)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type) values (?,?,?,?)
+Hibernate: select t1_0.id,t1_0.account_id,t1_0.amount,t1_0.occurred_at,t1_0.type from transactions t1_0 where t1_0.occurred_at>=? and t1_0.occurred_at<? order by t1_0.occurred_at
+Hibernate: select t1_0.id,t1_0.account_id,t1_0.amount,t1_0.occurred_at,t1_0.type from transactions t1_0
+Hibernate: delete from transactions where id=?
+Hibernate: delete from transactions where id=?
+Hibernate: delete from transactions where id=?
+Hibernate: delete from transactions where id=?
+Hibernate: delete from transactions where id=?
+Hibernate: delete from transactions where id=?
+Hibernate: delete from transactions where id=?
+Hibernate: delete from transactions where id=?
+Hibernate: delete from transactions where id=?
+Hibernate: insert into transactions (account_id,amount,occurred_at,type) values (?,?,?,?)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type) values (?,?,?,?)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type) values (?,?,?,?)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type) values (?,?,?,?)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type) values (?,?,?,?)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type) values (?,?,?,?)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type) values (?,?,?,?)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type) values (?,?,?,?)
+Hibernate: select coalesce(sum(t1_0.amount),0) from transactions t1_0 where t1_0.account_id=? and t1_0.type='SALE' and t1_0.occurred_at>=? and t1_0.occurred_at<?
+Hibernate: select t1_0.id,t1_0.account_id,t1_0.amount,t1_0.occurred_at,t1_0.type from transactions t1_0
+Hibernate: delete from transactions where id=?
+Hibernate: delete from transactions where id=?
+Hibernate: delete from transactions where id=?
+Hibernate: delete from transactions where id=?
+Hibernate: delete from transactions where id=?
+Hibernate: delete from transactions where id=?
+Hibernate: delete from transactions where id=?
+Hibernate: delete from transactions where id=?
+Hibernate: insert into transactions (account_id,amount,occurred_at,type) values (?,?,?,?)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type) values (?,?,?,?)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type) values (?,?,?,?)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type) values (?,?,?,?)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type) values (?,?,?,?)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type) values (?,?,?,?)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type) values (?,?,?,?)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type) values (?,?,?,?)
+Hibernate: select coalesce(sum(t1_0.amount),0) from transactions t1_0 where t1_0.account_id=? and t1_0.type='SALE' and t1_0.occurred_at>=? and t1_0.occurred_at<?
+Hibernate: select t1_0.id,t1_0.account_id,t1_0.amount,t1_0.occurred_at,t1_0.type from transactions t1_0
+Hibernate: delete from transactions where id=?
+Hibernate: delete from transactions where id=?
+Hibernate: delete from transactions where id=?
+Hibernate: delete from transactions where id=?
+Hibernate: delete from transactions where id=?
+Hibernate: delete from transactions where id=?
+Hibernate: delete from transactions where id=?
+Hibernate: delete from transactions where id=?
+Hibernate: insert into transactions (account_id,amount,occurred_at,type) values (?,?,?,?)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type) values (?,?,?,?)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type) values (?,?,?,?)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type) values (?,?,?,?)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type) values (?,?,?,?)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type) values (?,?,?,?)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type) values (?,?,?,?)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type) values (?,?,?,?)
+Hibernate: select t1_0.id,t1_0.account_id,t1_0.amount,t1_0.occurred_at,t1_0.type from transactions t1_0 where t1_0.occurred_at>=? and t1_0.occurred_at<? order by t1_0.occurred_at
+Hibernate: select t1_0.id,t1_0.account_id,t1_0.amount,t1_0.occurred_at,t1_0.type from transactions t1_0 where t1_0.occurred_at>=? and t1_0.occurred_at<? order by t1_0.occurred_at
+Hibernate: select t1_0.id,t1_0.account_id,t1_0.amount,t1_0.occurred_at,t1_0.type from transactions t1_0
+Hibernate: delete from transactions where id=?
+Hibernate: delete from transactions where id=?
+Hibernate: delete from transactions where id=?
+Hibernate: delete from transactions where id=?
+Hibernate: delete from transactions where id=?
+Hibernate: delete from transactions where id=?
+Hibernate: delete from transactions where id=?
+Hibernate: delete from transactions where id=?
+Hibernate: insert into transactions (account_id,amount,occurred_at,type) values (?,?,?,?)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type) values (?,?,?,?)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type) values (?,?,?,?)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type) values (?,?,?,?)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type) values (?,?,?,?)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type) values (?,?,?,?)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type) values (?,?,?,?)
+Hibernate: insert into transactions (account_id,amount,occurred_at,type) values (?,?,?,?)
+Hibernate: select t1_0.id,t1_0.account_id,t1_0.amount,t1_0.occurred_at,t1_0.type from transactions t1_0 where t1_0.occurred_at>=? and t1_0.occurred_at<? order by t1_0.occurred_at
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 5.367 s -- in ec.udla.pruebas.transactions.TransactionRepositoryPostgresIT
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 11, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- failsafe:3.5.2:verify (default) @ estrategia-pruebas ---
+[INFO] 
+[INFO] --- pitest:1.17.4:mutationCoverage (pit-report) @ estrategia-pruebas ---
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/pitest/pitest-entry/1.17.4/pitest-entry-1.17.4.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/pitest/pitest-entry/1.17.4/pitest-entry-1.17.4.jar (784 kB at 1.2 MB/s)
+[INFO] Root dir is : C:\Users\Alexander\source\estrategia-pruebas
+[INFO] Found plugin : Default csv report plugin
+[INFO] Found plugin : Default xml report plugin
+[INFO] Found plugin : Default html report plugin
+[INFO] Found plugin : Static initializer code detector plugin
+[INFO] Found plugin : Excluded annotations plugin
+[INFO] Found plugin : Try with resources filter
+[INFO] Found plugin : Inlined finally block filter plugin
+[INFO] Found plugin : Implicit null check filter
+[INFO] Found plugin : Method reference null check filter
+[INFO] Found plugin : For each loop filter
+[INFO] Found plugin : Enum junk filter
+[INFO] Found plugin : Record junk mutation filter
+[INFO] Found plugin : String switch filter
+[INFO] Found plugin : Assertions filter
+[INFO] Found plugin : Enum switch filter
+[INFO] Found plugin : Logging calls filter
+[INFO] Found plugin : Infinite for loop filter
+[INFO] Found plugin : Long running iterator loop filter
+[INFO] Found plugin : For loop counter filter
+[INFO] Found plugin : Kotlin junk mutations filter
+[INFO] Found plugin : Groovy junk mutations filter
+[INFO] Found plugin : Max mutations per class limit
+[INFO] Found plugin : Equals shortcut equivalent mutant filter
+[INFO] Found plugin : Trivial return vals equivalence filter
+[INFO] Found plugin : Filters mutants with line number <= 1
+[INFO] Found plugin : Division by one equivalent mutant filter
+[INFO] Found plugin : Lombok junk mutations filter
+[INFO] Found plugin : Filter mutations to defensive wrappers such as unmodifiableCollection on return or field write
+[INFO] Found plugin : Mutant export plugin
+[INFO] Found plugin : Auto add java.awt.headless=true to keep keyboard focus on Mac OS
+[INFO] Found plugin : Auto set number of threads based on machine
+[INFO] Found plugin : Automatically add -ea to launch args to enable assertions
+[INFO] Found plugin : Default build verifier
+[INFO] Found plugin : Detect missing JUnit5 plugin
+[INFO] Found plugin : Detect missing TestNG plugin
+[INFO] Found plugin : Detect missing kotlin plugin
+[INFO] Found plugin : Detect missing spring plugin
+[INFO] Found plugin : Default coverage exporter
+[INFO] Found shared classpath plugin : Default mutation engine
+[INFO] Found shared classpath plugin : JUnit 5 test framework support
+[INFO] Found shared classpath plugin : JUnit plugin
+[INFO] Found shared classpath plugin : Support for mocking frameworks using javassist
+[INFO] Found shared classpath plugin : Reset environment for javassist
+[INFO] Available mutators : EXPERIMENTAL_ARGUMENT_PROPAGATION,FALSE_RETURNS,TRUE_RETURNS,CONDITIONALS_BOUNDARY,CONSTRUCTOR_CALLS,EMPTY_RETURNS,INCREMENTS,INLINE_CONSTS,INVERT_NEGS,MATH,NEGATE_CONDITIONALS,NON_VOID_METHOD_CALLS,NULL_RETURNS,PRIMITIVE_RETURNS,REMOVE_CONDITIONALS_EQUAL_IF,REMOVE_CONDITIONALS_EQUAL_ELSE,REMOVE_CONDITIONALS_ORDER_IF,REMOVE_CONDITIONALS_ORDER_ELSE,VOID_METHOD_CALLS,EXPERIMENTAL_BIG_DECIMAL,EXPERIMENTAL_BIG_INTEGER,EXPERIMENTAL_MEMBER_VARIABLE,EXPERIMENTAL_NAKED_RECEIVER,REMOVE_INCREMENTS,EXPERIMENTAL_SWITCH
+[INFO] Adding org.pitest:pitest-junit5-plugin to SUT classpath
+[INFO] Adding org.pitest:pitest to SUT classpath
+[INFO] Mutating from C:\Users\Alexander\source\estrategia-pruebas\target\classes
+21:18:57 PIT >> INFO : Verbose logging is disabled. If you encounter a problem, please enable it before reporting an issue.
+21:18:57 PIT >> INFO : Created 3 mutation test units in pre scan
+21:18:58 PIT >> INFO : Sending 7 test classes to minion
+21:18:58 PIT >> INFO : Sent tests to minion
+21:18:58 PIT >> INFO : MINION : Mockito is currently self-attaching to enable the inline-mock-maker. This will no longer work in future releases of the JDK. Please add Mockito as an agent to your build what is described in Mockito's documentation: https://javadoc.io/doc/org.mockito/mockito-core/latest/org/mockito/Mockito.html#0.3
+21:18:59 PIT >> INFO : MINION : WARNING: A Java agent has been loaded dynamically (C:\Users\Alexander\.m2\repository\net\bytebuddy\byte-buddy-agent\1.15.11\byte-buddy-agent-1.15.11.jar)
+21:18:59 PIT >> INFO : MINION : WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+21:18:59 PIT >> INFO : MINION : WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+21:18:59 PIT >> INFO : MINION : WARNING: Dynamic loading of agents will be disallowed by default in a future release
+21:18:59 PIT >> INFO : MINION : OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-21:19:00 PIT >> INFO : Calculated coverage in 2 seconds.
+21:19:00 PIT >> INFO : Created 2 mutation test units
+/-21:19:06 PIT >> INFO : Completed in 9 seconds
+================================================================================
+- Mutators
+================================================================================
+> org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE
+>> Generated 3 Killed 3 (100%)
+> KILLED 3 SURVIVED 0 TIMED_OUT 0 NON_VIABLE 0 
+> MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
+> NO_COVERAGE 0 
+--------------------------------------------------------------------------------
+> org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator
+>> Generated 3 Killed 3 (100%)
+> KILLED 3 SURVIVED 0 TIMED_OUT 0 NON_VIABLE 0 
+> MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
+> NO_COVERAGE 0 
+--------------------------------------------------------------------------------
+> org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+>> Generated 2 Killed 2 (100%)
+> KILLED 2 SURVIVED 0 TIMED_OUT 0 NON_VIABLE 0 
+> MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
+> NO_COVERAGE 0 
+--------------------------------------------------------------------------------
+> org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+>> Generated 2 Killed 2 (100%)
+> KILLED 2 SURVIVED 0 TIMED_OUT 0 NON_VIABLE 0 
+> MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
+> NO_COVERAGE 0 
+--------------------------------------------------------------------------------
+> org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+>> Generated 3 Killed 3 (100%)
+> KILLED 3 SURVIVED 0 TIMED_OUT 0 NON_VIABLE 0 
+> MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
+> NO_COVERAGE 0 
+--------------------------------------------------------------------------------
+> org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+>> Generated 6 Killed 6 (100%)
+> KILLED 6 SURVIVED 0 TIMED_OUT 0 NON_VIABLE 0 
+> MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
+> NO_COVERAGE 0 
+--------------------------------------------------------------------------------
+> org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_IF
+>> Generated 3 Killed 3 (100%)
+> KILLED 3 SURVIVED 0 TIMED_OUT 0 NON_VIABLE 0 
+> MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
+> NO_COVERAGE 0 
+--------------------------------------------------------------------------------
+> org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanFalseReturnValsMutator
+>> Generated 1 Killed 1 (100%)
+> KILLED 1 SURVIVED 0 TIMED_OUT 0 NON_VIABLE 0 
+> MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
+> NO_COVERAGE 0 
+--------------------------------------------------------------------------------
+> org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+>> Generated 6 Killed 6 (100%)
+> KILLED 6 SURVIVED 0 TIMED_OUT 0 NON_VIABLE 0 
+> MEMORY_ERROR 0 NOT_STARTED 0 STARTED 0 RUN_ERROR 0 
+> NO_COVERAGE 0 
+--------------------------------------------------------------------------------
+================================================================================
+- Timings
+================================================================================
+> pre-scan for mutations : < 1 second
+> scan classpath : < 1 second
+> coverage and dependency analysis : 2 seconds
+> build mutation tests : < 1 second
+> run mutation analysis : 6 seconds
+--------------------------------------------------------------------------------
+> Total  : 9 seconds
+--------------------------------------------------------------------------------
+================================================================================
+- Statistics
+================================================================================
+>> Line Coverage (for mutated classes only): 28/28 (100%)
+>> 7 tests examined
+>> Generated 29 mutations Killed 29 (100%)
+>> Mutations with no coverage 0. Test strength 100%
+>> Ran 106 tests (3.66 tests per mutation)
+Enhanced functionality available at https://www.arcmutate.com/
+
+Build messages:- 
+* Project uses Spring, but the Arcmutate Spring plugin is not present. (https://docs.arcmutate.com/docs/spring.html)
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  43.971 s
+[INFO] Finished at: 2026-12-07T21:19:06-05:00
+[INFO] ------------------------------------------------------------------------
+===== Codigo de salida: 0 =====
