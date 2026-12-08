@@ -52,4 +52,4 @@ src/test/java/ec/udla/pruebas/
 La carpeta `capturas/` contiene la salida de `mvn verify` y los informes de PIT inicial y final.
 
 ## Declaración del uso de IA
-Se usó Claude (Anthropic), modelo Claude Opus 5.5, para generar el código, las pruebas, el `pom.xml`, los scripts `.bat` y este LEEME; para diagnosticar los fallos de cada ejecución a partir de los registros; y para redactar los borradores del informe y la presentación. Por criterio propio, el estudiante decidió hacer la tarea individualmente, ejecutar el proyecto en su equipo con Docker Desktop para probar contra un Postgres real, ejecutar y comprobar cada corrida y pedir la corrida inicial de PIT para analizar los mutantes vivos con datos reales.
+Se usó Claude (Anthropic), modelo Claude Opus 5.5, para generar el código, las pruebas, el `pom.xml`, los scripts `.bat` y este LEEME; para diagnosticar los fallos de cada ejecución a partir de los registros. Por criterio propio, el estudiante decidió ejecutar el proyecto en su equipo con Docker Desktop para probar contra un Postgres real, ejecutar y comprobar cada corrida y pedir la corrida inicial de PIT para analizar los mutantes vivos con datos reales.
